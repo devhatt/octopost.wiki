@@ -20,3 +20,5 @@ describe('MyButtonComponent', () => {
   });
 });
 ```
+
+## Testes de Integração
