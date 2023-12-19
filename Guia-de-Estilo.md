@@ -1,41 +1,9 @@
-# DevHat JavaScript/React Style Guide() {
+# DevHat JavaScript/React Style Guide()
 
 Reference Style Guide
 
 - [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)
 - [Airbnb](https://github.com/airbnb/javascript/tree/master)
-
-## Sumário
-
-- [DevHat JavaScript/React Style Guide() {](#devhat-javascriptreact-style-guide-)
-  - [Sumário](#sumário)
-  - [Regras básicas](#regras-básicas)
-  - [Estrutura de componentes](#estrutura-de-componentes)
-  - [Criando componentes](#criando-componentes)
-  - [Exportando arquivos](#exportando-arquivos)
-  - [Custom hooks](#custom-hooks)
-  - [Componentes em PascalCase](#componentes-em-pascalcase)
-  - [Nomeando coisas](#nomeando-coisas)
-  - [Class component](#class-component)
-  - [Estilizando componentes](#estilizando-componentes)
-  - [Tipando componentes](#tipando-componentes)
-  - [Testes unitários](#testes-unitários)
-  - [Alt em imagens](#alt-em-imagens)
-  - [Estrutura de pastas do projeto](#estrutura-de-pastas-do-projeto)
-
-<a name="regras-basicas"></a>
-<a name="estrutura-de-componentes"></a>
-<a name="criando-componentes"></a>
-<a name="exportando-arquivos"></a>
-<a name="custom-hooks"></a>
-<a name="arquivos-em-pascalcase"></a>
-<a name="nomeando-coisa"></a>
-<a name="class-component"></a>
-<a name="estilizando-componentes"></a>
-<a name="tipando-componentes"></a>
-<a name="testes-unitários"></a>
-<a name="alt-em-images"></a>
-<a name="estrutura-de-pastas"></a>
 
 ## Regras básicas
 
@@ -44,7 +12,7 @@ Reference Style Guide
 - Componentes unicamente em TSX
 - Código apenas em inglês
 
-> `Por que? Por mais que todos os contribuídores sejam brasileiros é importante padronizarmos todo o código em inglês para evitar uma mistura de inglês e português, algo do tipo "setNome()", um dos principais motivos também é a acessibilidade, muitas ferramentas de tradução automática e leitores de tela são mais eficazes quando lidam com texto em inglês.`
+> `Por que? Por mais que todos os contribuidores sejam brasileiros é importante padronizarmos todo o código em inglês para evitar uma mistura de inglês e português, algo do tipo "setNome()", um dos principais motivos também é a acessibilidade, muitas ferramentas de tradução automática e leitores de tela são mais eficazes quando lidam com texto em inglês.`
 
 ## Estrutura de componentes
 
