@@ -22,3 +22,6 @@ describe('MyButtonComponent', () => {
 ```
 
 ## Testes de Integração
+
+Exemplo: 
+https://github.com/microsoft/playwright/tree/f212fd1a8318345147c7357ced36db21acd477a0/examples
